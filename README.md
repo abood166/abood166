@@ -1,36 +1,13 @@
-👋 About Me
-I am Eng. Abdullah Bdwan, a Computer Engineering graduate with a strong interest in web development, problem-solving, and data structures. I am continuously improving my technical skills and building real-world projects to strengthen my expertise.
+# Hi, I’m Abdullah Bdwan
 
-💻 Technical Skills
-- Frontend Development: HTML, CSS, JavaScript, Bootstrap
-- Backend Development: PHP, Java
-- Database: MySQL
-- Computer Science Fundamentals: Data Structures & Algorithms
-- Additional Experience: Data Entry
+I’m a Computer Engineering graduate from the Islamic University of Gaza, ready to start as a junior software developer. I’m open to remote junior developer roles and internships, especially in PHP backend development.
 
-🌱 Currently Learning
-- Advanced JavaScript concepts
-- Data Structures & Problem Solving
-- Backend development with PHP & MySQL
-- front-end web applications
-- Strengthening my frontend development skills through projects
-I have already learned PHP, Java, and MySQL, but I have not yet built full applications using them. My current focus is to become stronger in frontend development first, then start building complete backend and full-stack projects.
+## Selected projects
 
-🤝 Collaboration Interests
-I am looking to collaborate on:
-- Frontend web development projects
-- Open-source contributions
-- Problem-solving and algorithm practice projects
-- Beginner-friendly real-world applications
+- **Hotel Management System:** I built a user-management module with PHP and MySQL that handles login, role-based access, account activation, and profile image validation.
+- **Clinic Management System:** My graduation team built a Laravel and MySQL application for patient registration, appointment scheduling, and invoicing. I co-wrote the technical documentation and reviewed the database design with the team.
+- **PHP MVC Framework:** I built a small framework in native PHP with request routing, view rendering, and database migrations.
 
-📫 Contact Me
-📧 Email: abdullahbdwan1900@gmail.com
-📱 Phone: +970-597220743
+## Tools I use
 
-🚀 Goal
-To become a strong full-stack web developer and improve continuously through real projects, teamwork, and problem-solving practice.
-
-<!---
-abood166/abood166 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+PHP · MySQL · Git · JavaScript · HTML · CSS · Bootstrap
